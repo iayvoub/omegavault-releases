@@ -110,3 +110,9 @@ The desktop app is free. Taktut has a free Hobby plan and a Pro plan for teams. 
 This repository holds the installers, the update files the app reads and the script that draws this page. The app is built from a private repository, so its source code is not here.
 
 Install steps in more detail are in the [desktop docs](https://docs.omegavault.app/desktop). The website is [omegavault.app](https://omegavault.app).
+
+## Licence
+
+The app is free to download, install and use. It is closed source and all rights are reserved, so please link to this page instead of hosting copies of the installers. The terms are in [LICENSE](LICENSE).
+
+The script that draws this page is under the [MIT License](.github/readme/LICENSE). The two fonts it embeds are under the SIL Open Font License, and their licence files sit [beside them](.github/readme/fonts). The Taktut name, mark and images are reserved.

@@ -1,0 +1,65 @@
+Taktut desktop app licence
+
+Copyright (c) 2026 Taktut. All rights reserved.
+
+This licence covers the Taktut desktop app, formerly OmegaVault: the
+installers and update files published on this repository's Releases page.
+
+
+1. What you may do
+
+You may download, install and use the app free of charge.
+
+Your use of the Taktut service through the app is governed by the Taktut
+Terms of Service: https://about.omegavault.app/legal/terms
+
+
+2. What you may not do
+
+You may not:
+
+  a. sell, rent, lease or sublicense the app;
+  b. redistribute the installers or host copies of them elsewhere. Link to
+     this repository or to https://omegavault.app/download instead;
+  c. modify the app, or reverse engineer, decompile or disassemble it,
+     except where the law gives you that right despite this term;
+  d. remove or change any copyright or trademark notice in the app.
+
+
+3. Open-source components
+
+The app includes open-source components. Each one stays under its own
+licence, and nothing in this licence limits your rights under those
+licences.
+
+
+4. Names and marks
+
+"Taktut", "OmegaVault" and the Taktut mark belong to Taktut. This licence
+gives no right to use them.
+
+
+5. No warranty
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT THE LAW ALLOWS, TAKTUT
+IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE APP
+OR ITS USE.
+
+
+6. Ending
+
+This licence ends if you break its terms. When it ends, stop using the app
+and remove your copies of it.
+
+
+Other parts of this repository
+
+  - The script that draws the README, in .github/readme, is under the MIT
+    License. See .github/readme/LICENSE.
+  - The two fonts in .github/readme/fonts are under the SIL Open Font
+    License 1.1. See the OFL files beside them.
+  - The README's text and the images in .github/assets, including the
+    Taktut mark, are copyright Taktut, all rights reserved. The images
+    embed parts of the two fonts, which stay under their own licence.

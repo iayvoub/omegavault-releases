@@ -1,0 +1,56 @@
+{
+  "tag": "v0.3.0",
+  "version": "0.3.0",
+  "published": "2026-11-26T16:54:32Z",
+  "page": "https://github.com/iayvoub/omegavault-releases/releases/tag/v0.3.0",
+  "installers": [
+    {
+      "slot": "mac",
+      "name": "OmegaVault-0.3.0-mac-universal.dmg",
+      "size": 236388994,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-mac-universal.dmg"
+    },
+    {
+      "slot": "win",
+      "name": "OmegaVault-0.3.0-win.exe",
+      "size": 250428498,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-win.exe"
+    },
+    {
+      "slot": "win-x64",
+      "name": "OmegaVault-0.3.0-win-x64.exe",
+      "size": 128561338,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-win-x64.exe"
+    },
+    {
+      "slot": "win-arm64",
+      "name": "OmegaVault-0.3.0-win-arm64.exe",
+      "size": 122608676,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-win-arm64.exe"
+    },
+    {
+      "slot": "linux-x64-appimage",
+      "name": "OmegaVault-0.3.0-linux-x86_64.AppImage",
+      "size": 137359229,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-linux-x86_64.AppImage"
+    },
+    {
+      "slot": "linux-arm64-appimage",
+      "name": "OmegaVault-0.3.0-linux-arm64.AppImage",
+      "size": 138578145,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-linux-arm64.AppImage"
+    },
+    {
+      "slot": "linux-x64-deb",
+      "name": "OmegaVault-0.3.0-linux-amd64.deb",
+      "size": 110036036,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-linux-amd64.deb"
+    },
+    {
+      "slot": "linux-arm64-deb",
+      "name": "OmegaVault-0.3.0-linux-arm64.deb",
+      "size": 104878968,
+      "url": "https://github.com/iayvoub/omegavault-releases/releases/download/v0.3.0/OmegaVault-0.3.0-linux-arm64.deb"
+    }
+  ]
+}
